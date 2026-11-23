@@ -3,23 +3,15 @@
 Proyecto colaborativo de la Fase 4 del curso Programación 213023 de la
 Universidad Nacional Abierta y a Distancia. Grupo 308.
 
-## Aporte individual de Alejandro Palacios
-
-Este repositorio contiene el aporte individual inicial de **Alejandro
-Palacios** al proyecto del grupo 308. El trabajo incluye la arquitectura del
-dominio, las excepciones personalizadas, el registro de eventos y errores, las
-simulaciones válidas e inválidas, las pruebas automatizadas, las evidencias y
-el informe individual.
-
-Repositorio del proyecto:
-[Alexpalagomez1255/unad-programacion-fase4-grupo-308](https://github.com/Alexpalagomez1255/unad-programacion-fase4-grupo-308)
-El informe grupal se preparará posteriormente, cuando se integren y validen
-los aportes de los demás integrantes.
-
 La aplicación implementa el Ejercicio 1 del Anexo 3 para la empresa Software
 FJ. Gestiona clientes, servicios y reservas en memoria, sin bases de datos. Los
 únicos archivos persistentes son el log de eventos y la evidencia JSON de las
 simulaciones.
+
+Este repositorio se limita al código fuente de la aplicación, sus pruebas
+automatizadas y las evidencias técnicas generadas durante la ejecución. Los
+informes académicos, documentos de oficina e imágenes se conservan fuera del
+repositorio.
 
 ## Funcionalidades
 
@@ -63,7 +55,6 @@ La primera orden genera:
 src/software_fj/           Código del dominio y configuración de logs
 tests/                     Pruebas automatizadas
 evidencias/                Resultados reproducibles de las simulaciones
-output/pdf/                Informe del aporte individual
 simulaciones.py            Ejecutor secuencial de casos válidos e inválidos
 ```
 
